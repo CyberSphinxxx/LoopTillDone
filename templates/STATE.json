@@ -1,0 +1,34 @@
+{
+  "protocol_version": "0.3",
+  "project": "example-project",
+  "record_dir": ".looptilldone",
+  "brief_revision": 1,
+  "workflow": null,
+  "delivery": null,
+  "mode": "checkpoint",
+  "capability": "execution",
+  "status": "intake",
+  "current_phase": null,
+  "current_task": null,
+  "attempts_on_task": 0,
+  "limits": {
+    "max_attempts_per_task": 3,
+    "max_no_progress_attempts": 2,
+    "build_tasks_per_batch": 10,
+    "max_cost": null,
+    "max_elapsed_minutes": null,
+    "usage_measurement": "unavailable"
+  },
+  "authorization": {
+    "target_workspace": null,
+    "local_work": "unconfirmed",
+    "dependency_installation": "unconfirmed",
+    "external_services": [],
+    "publishing": "unconfirmed",
+    "notes": "Use actual user/host authorization; null limits are unspecified, not infinite spending permission."
+  },
+  "pending_approval": null,
+  "completed_phases": [],
+  "next_action": "Collect the brief, build-now or project-kit delivery choice, and coding control mode.",
+  "updated_at": null
+}

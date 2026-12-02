@@ -1,0 +1,10 @@
+# Local credentials and generated dependency directories
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+__pycache__/
+
+# Deliberately no ignore rule for .prompt-loop/: sanitized project records
+# can be versioned in the target project. Review them for sensitive data first.

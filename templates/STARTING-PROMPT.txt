@@ -1,0 +1,25 @@
+Start implementing the project in this attached or extracted LoopTillDone kit.
+
+Read START-HERE.md, MANIFEST.md, LOOP.md, PROJECT.md, and SETUP.md fully.
+Use the progress directory recorded in MANIFEST.md (normally .looptilldone/).
+Read its brief.md, plan.md, state.json, handoff.md, and the first incomplete
+phase prompt. Inspect included source files and reconcile any prior work.
+
+Use the saved checkpoint/autonomous mode, requirements, limits, attempt
+counters, and pending reviews. Do not repeat answered onboarding questions.
+Ask only for unresolved inputs required to proceed, including missing
+source/assets or workspace access. Preparing this kit did not prove that
+dependencies are installed or application checks have passed.
+
+This request starts implementation, not preparation of another kit.
+Record the transition from delivery project_kit to build_now. If state is
+kit_ready, move it to ready. Recheck your actual capabilities and applicable
+permissions; the archive does not grant additional access or authority.
+In checkpoint mode, present the plan for approval unless a valid prior plan
+approval is recorded, then stop at the configured phase reviews. In
+autonomous mode, proceed through the agreed phases as authorized without
+phase approval questions. Start from the first incomplete task, save
+progress, and report actual checks and remaining gaps honestly.
+
+If you cannot access the kit contents or a writable project workspace,
+explain what access is needed and do not claim implementation began.
