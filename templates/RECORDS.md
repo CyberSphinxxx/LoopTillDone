@@ -73,3 +73,5 @@ Evidence can be a small command-output excerpt, screenshot, inspected file, or s
 ## Delivery audit and retrospective
 
 Compare original intent and the current brief against the evidence matrix. List changed/dropped scope with its authorization, all open gaps, run instructions, and tool decisions. Record what helped, what failed, and one improvement; the retrospective does not start a new build cycle.
+
+Lead the final handoff with a run card: result/artifact location, verified start/use instructions or clearly proposed setup, one key thing to try, actual checks/limitations, and the exact next action. A project kit points to STARTING-PROMPT.txt and remains explicitly unexecuted.

@@ -18,7 +18,7 @@
 ## Continuation prompt
 
 ```text
-Resume this project using LoopTillDone v0.3. Read the current START.md
+Resume this project using LoopTillDone v0.4. Read the current START.md
 for that version, then brief.md in the recorded directory, state.json, plan.md,
 handoff.md, and the current phase prompt. Inspect the actual workspace
 and relevant evidence before relying on saved status. Reconcile any

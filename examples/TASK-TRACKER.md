@@ -35,7 +35,7 @@ Example dependency-ordered build tasks: T1 add/validate a task (R1); T2 complete
 
 ## Example generated execution prompt: P3
 
-Use LoopTillDone v0.3. Verify the personal task tracker against R1–R5 from `.looptilldone/brief.md`. Read state.json, the current implementation, P1's design notes, and P2's build record. Do not add accounts, external storage, analytics, or deployment.
+Use LoopTillDone v0.4. Verify the personal task tracker against R1–R5 from `.looptilldone/brief.md`. Read state.json, the current implementation, P1's design notes, and P2's build record. Do not add accounts, external storage, analytics, or deployment.
 
 1. Start the app using its recorded local run instructions. Use the available browser tool; if none exists, investigate an authorized browser-testing setup and record its exact source and version. If execution remains impossible, mark browser checks unrun and preserve that blocker.
 2. In an isolated test browser profile, add a task, reject blank input with a useful message, complete a task, and delete a task. Verify the visible state after each action. Cover R1 and R2.

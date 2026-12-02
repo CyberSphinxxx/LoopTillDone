@@ -2,7 +2,7 @@
 
 ## Execution prompt
 
-Use LoopTillDone protocol v0.3 and the target project's existing instructions.
+Use LoopTillDone protocol v0.4 and the target project's existing instructions.
 
 **Goal:** <observable result>. Cover requirements <IDs> from brief revision <N>, using the selected <quick/standard> workflow.
 

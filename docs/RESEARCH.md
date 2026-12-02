@@ -18,6 +18,11 @@ Primary sources reviewed on 2026-12-02. The recommendations below are design inf
 | [Graphify](https://github.com/Graphify-Labs/graphify) | Offers codebase knowledge graphs; identifies the official package as graphifyy | Use when navigation complexity justifies it; verify source identity and selected execution mode |
 | [Unslop UI](https://github.com/heydamir/unslop) | Offers a skill for refining generated interfaces | Offer a targeted design pass rather than a compulsory dependency |
 | [Playwright](https://playwright.dev/docs/intro) | Supports repeatable browser tests | Verify critical user journeys when suitable tools are available |
+| [Impeccable](https://github.com/pbakaus/impeccable) | Provides targeted design critique, audit, and polish capabilities | Offer an alternative to Unslop for UI refinement; choose one primary approach |
+| [Context7](https://github.com/upstash/context7) | Supplies version-specific library documentation via supported CLI/skill or MCP integrations | Match the project's installed versions and use direct official documentation as a sufficient fallback |
+| [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) | Includes focused UI guidelines and React performance guidance alongside other skills | Select relevant review skills without installing unrelated capabilities |
+| [axe-core](https://github.com/dequelabs/axe-core) | Provides automated accessibility tests and identifies findings requiring manual review | Supplement keyboard/visual checks and disclose remaining coverage gaps |
+| [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Exposes browser automation to agent clients | Reuse the existing browser interface; add an agent interface only when needed |
 
 ## Recommended positioning
 
@@ -39,6 +44,8 @@ The changes are our own instruction design inspired by the documented patterns a
 | Bounded repair and delivery gap audit | Stall/attempt limits and final audit | Concrete stop rules, with no mandatory orchestration package |
 
 Root README onboarding is LoopTillDone's intended entry experience. Its reliability across link readers remains a live-evaluation question. The core has no installer and does not require installing the related frameworks.
+
+v0.4 keeps tool choice in the existing plan, adds a short visual direction and one bounded finishing pass, and leads delivery with a run card. These are design choices to evaluate, not claims that a helper guarantees a better result. The source review does not test the tools inside a LoopTillDone run; no additional onboarding questions, phase types, or state fields were added for them.
 
 ## Questions that require real evaluation
 

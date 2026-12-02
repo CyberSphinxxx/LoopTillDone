@@ -23,7 +23,7 @@ Before Q1, present this plan for approval. After each passed phase, checkpoint m
 
 ## Q1 execution prompt
 
-Use LoopTillDone v0.3, quick workflow, brief revision 1. Read the target project's instructions, `.looptilldone/state.json`, brief.md, plan.md, and the task-input/storage code. Respect the local-work authorization and non-goals above.
+Use LoopTillDone v0.4, quick workflow, brief revision 1. Read the target project's instructions, `.looptilldone/state.json`, brief.md, plan.md, and the task-input/storage code. Respect the local-work authorization and non-goals above.
 
 Inspect the existing stack, input path, persistence path, and available checks. Reproduce the blank-title problem in an isolated test context when possible; avoid the user's personal data. Capture baseline failures separately. Define one bounded implementation task, T1, covering R1/R2 with input, output, dependency, check, status, and attempt counter. Do not change application code in this phase.
 
@@ -31,7 +31,7 @@ Use available project tools; record reused/skipped tools and any inability to re
 
 ## Q2 execution prompt
 
-Use LoopTillDone v0.3 and the approved/current quick plan. Read R1/R2, T1, Q1 evidence, state, and relevant implementation. Confirm the phase review gate is satisfied under the current mode.
+Use LoopTillDone v0.4 and the approved/current quick plan. Read R1/R2, T1, Q1 evidence, state, and relevant implementation. Confirm the phase review gate is satisfied under the current mode.
 
 Implement the smallest change preventing blank and whitespace-only titles from reaching persistence, with useful validation feedback. Preserve valid-title behavior. Add or update a focused regression check using existing tooling where practical. Keep non-goals out of the diff. Record tools reused or any justified authorized addition.
 
@@ -39,7 +39,7 @@ Review requirements first: R1 rejects invalid input, R2 still creates exactly on
 
 ## Q3 execution prompt
 
-Use LoopTillDone v0.3. Read state, the actual diff, original/current brief, T1 results, and prior evidence. Reconcile partial work before checking it.
+Use LoopTillDone v0.4. Read state, the actual diff, original/current brief, T1 results, and prior evidence. Reconcile partial work before checking it.
 
 Use available browser/API/test tools to check blank input, whitespace-only input, and valid input through the applicable input-to-storage path. Record actual results and baseline failures. Inspect the validation message and main keyboard interaction when there is a UI. Reuse still-valid evidence and rerun affected checks where needed. No dependency is required merely to fill a checklist.
 

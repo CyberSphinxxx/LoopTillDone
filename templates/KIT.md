@@ -35,7 +35,7 @@ Include supplied source/assets where authorized, preserving layout and needed ma
 
 ## Fresh-kit state
 
-Set `protocol_version: 0.3`, `delivery: project_kit`, `status: kit_ready`, the chosen `mode`, and first incomplete phase/task. For a fresh kit, attempts are zero and no build phases are complete. Record archive checks as preparation evidence and app tests as unrun. If exporting prior work, preserve actual progress, pending gates, and task counters.
+Set `protocol_version: 0.4`, `delivery: project_kit`, `status: kit_ready`, the chosen `mode`, and first incomplete phase/task. For a fresh kit, attempts are zero and no build phases are complete. Record archive checks as preparation evidence and app tests as unrun. If exporting prior work, preserve actual progress, pending gates, and task counters.
 
 Kit completion is not software completion. The recipient's explicit request to start implementation switches delivery to `build_now`, records the transition, rechecks permissions/capabilities, and uses the saved coding mode. Receiving a kit only for inspection does not activate execution.
 

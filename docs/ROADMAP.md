@@ -1,6 +1,6 @@
 # Build and launch plan
 
-## v0.3 — instruction prototype
+## v0.4 — instruction prototype
 
 Use the files in this repository as the first reviewable version. Keep the core dependency-free and software-first. Start with one small new project and one existing-codebase change. Validate intake, phase prompts, both delivery choices, both coding modes, evidence, and resume behavior before expanding the tool catalog.
 
@@ -20,7 +20,7 @@ Track:
 
 Compare against a baseline prompt such as "Build this project and test it" using comparable tasks and available tools. Test optional Graphify/Unslop integrations separately so their effects do not obscure the core workflow's behavior. Do not claim superiority from a single curated example.
 
-## v0.4 — improve from evidence
+## v0.5 — improve from evidence
 
 Shorten rules that agents ignore or that cause excessive questions. Live-test the included quick-fix and task-tracker examples, then add tested recipes for APIs and existing-codebase features. Consider optional skill packages only after the portable core works. Introduce schema validation or a small runner if actual failures show that instruction compliance is insufficient.
 

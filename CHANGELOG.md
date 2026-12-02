@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4 — 2026-12-02
+
+- Reworked README onboarding around one repo link, two decisions, a visible kit preview, and optional maintainer details.
+- Added targeted Impeccable, Context7, Vercel review skills, and axe-core candidates with exact sources and fallbacks.
+- Kept four intake questions and existing state/phase structure; tool selection happens in the current plan rather than another questionnaire.
+- Added a short visual direction, one bounded finishing pass, and a compact delivery run card.
+- Preserved build-now versus kit-only behavior, permissions, retry limits, and honest verification status.
+
 ## 0.3 — 2026-12-02
 
 - Added an explicit onboarding choice: build here now or prepare a project ZIP kit for another coding agent.
