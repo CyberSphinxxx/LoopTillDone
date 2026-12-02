@@ -34,7 +34,7 @@ Non-software recipes can reuse the core with appropriate research, writing, desi
 
 Repository: [CyberSphinxxx/LoopTillDone](https://github.com/CyberSphinxxx/LoopTillDone), public, default branch `main`.
 
-1. Keep source files and dotfiles at the repository root. Keep generated project kits and local scratch assets outside the protocol repository.
+1. Keep source files and dotfiles at the repository root. Keep user-generated project kits and local scratch assets outside the protocol repository. The checked-in task-tracker demo is an intentional exception, with expanded sources and a rebuild/check script.
 2. Select a project license before tagging a stable release; license selection is currently open.
 3. Verify that an agent receiving the root URL follows the README pointer to START.md. Keep the copy/paste START.md fallback.
 4. Add one sanitized real run demonstrating checkpoint mode and one demonstrating autonomous mode. Label untested providers and tools clearly.

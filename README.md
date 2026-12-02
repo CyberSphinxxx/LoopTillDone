@@ -23,6 +23,16 @@ Describe your idea when the agent asks. Share any existing code or constraints, 
 
 No LoopTillDone installation or API key is required. Your agent supplies its tools and access. If it cannot open links, paste or attach [START.md](START.md).
 
+## Try the task-tracker demo
+
+**Repo link → short brief → project ZIP → starting prompt.**
+
+Use the [walkthrough and sample answers](examples/task-tracker/README.md) to request a browser task tracker with add/complete/delete, filters, and local persistence. The prepared kit carries autonomous coding mode and all four phase prompts.
+
+**[Download the project kit](https://github.com/CyberSphinxxx/LoopTillDone/raw/refs/heads/main/examples/task-tracker/task-tracker-kit.zip)** · [Read its starting prompt](examples/task-tracker/task-tracker-kit/STARTING-PROMPT.txt)
+
+Upload or extract it for your coding agent, then paste the full starting prompt. The archive has been generated and validated; application implementation and browser checks are still unrun. This demo ends at the handoff, without claiming a finished task tracker.
+
 ## Build here—or take the plan with you
 
 **Build here:** the agent writes phase prompts, implements small tasks, checks results, repairs failures, and saves progress. Checkpoint mode lets you review the plan and each passed phase; autonomous mode continues within the agreed scope.
@@ -68,7 +78,7 @@ Overlapping UI skills are alternatives. Every addition needs a source, purpose, 
 
 ## Examples and project status
 
-Try the [task-tracker example](examples/TASK-TRACKER.md) or the [three-phase bug-fix example](examples/QUICK-FIX.md). Both are illustrations, not recorded successful builds.
+Try the [downloadable task-tracker handoff](examples/task-tracker/README.md), the [phase-prompt illustration](examples/TASK-TRACKER.md), or the [three-phase bug-fix example](examples/QUICK-FIX.md). None claims an executed application build.
 
 **v0.4 instruction prototype.** See [validation](docs/VALIDATION.md) for file/archive checks. Live compatibility and quality benchmarks remain pending. Autonomous work respects permissions and limits; a link cannot grant tools or restart an ended session.
 

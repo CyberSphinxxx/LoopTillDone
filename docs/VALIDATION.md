@@ -4,8 +4,8 @@ Checked on 2026-12-02.
 
 ## File integrity checks
 
-- Checked 21 repository files, including the kit-format and starting-prompt templates.
-- All 18 relative Markdown file links resolve within the repository.
+- Checked 44 repository files, including the downloadable task-tracker demo, its expanded kit, checksum, and builder/checker.
+- All 35 relative Markdown file links resolve within the repository.
 - Markdown code fences are paired; active documents use LoopTillDone branding. Historical names remain only in migration/history material.
 - The state template parses as JSON, has all 18 core fields including delivery intent, and matches the core's version and default record directory.
 - State limits match the protocol: three total attempts and two consecutive no-progress attempts per task.
@@ -39,6 +39,12 @@ The evaluation catalog now contains 45 behavioral scenarios for subsequent live 
 Generated two synthetic quick-fix kit fixtures in scratch storage, one per coding mode. Each contained 15 files, three complete phase-prompt excerpts from the quick-fix example, a full local protocol copy, and explicit notice that source was missing and application checks were unrun. These are format fixtures, not completed user projects.
 
 Both passed ZIP integrity, fresh extraction, safe relative-path and no-symlink checks, byte-for-byte file comparison, exact manifest coverage, phase-file coverage, protocol-copy comparison, and saved mode/readiness checks. The preparing scripts performed no application implementation, dependency installation, or external-agent execution. These archive checks do not prove that a receiving model will obey the prompt.
+
+## Downloadable task-tracker demo
+
+The [worked demo](../examples/task-tracker/README.md) adds a real 17-file project-kit archive with four fully written phase prompts and six task records. The builder/checker passed inventory/hash coverage, local references, full protocol inclusion, safe paths, fresh extraction, and fresh kit-ready/autonomous state checks. A second check verified that the manifest/archive/checksum are current. The starting prompt requests recipient activation explicitly; no application implementation or browser result is claimed.
+
+The staged files were also exported through Git's checkout filters and the checker was run there to verify that the downloaded/check-out kit remains consistent. Text line endings are pinned and the ZIP is marked binary.
 
 ## Live validation status
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## Task-tracker demo — 2026-12-02
+
+- Added a worked repo-link-to-ZIP walkthrough with authored sample intake answers and a real downloadable project kit.
+- Included the full local v0.4 protocol, tailored project/setup records, six task records, four complete phase prompts, and a ready-to-paste starting prompt.
+- Preserved fresh kit-ready/autonomous state with no completed application phases or claimed app checks.
+- Added a standard-library archive builder/checker, inventory hashes, archive checksum, and stable text line endings.
+- Linked the download and starting prompt prominently in the README. The core protocol remains v0.4.
+
 ## 0.4 — 2026-12-02
 
 - Reworked README onboarding around one repo link, two decisions, a visible kit preview, and optional maintainer details.

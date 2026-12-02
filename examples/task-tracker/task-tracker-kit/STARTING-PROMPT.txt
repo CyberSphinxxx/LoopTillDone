@@ -1,0 +1,26 @@
+Build the personal task tracker from this attached or extracted kit.
+Read START-HERE.md, MANIFEST.md, LOOP.md, PROJECT.md, and SETUP.md,
+then .looptilldone/brief.md, plan.md, state.json, handoff.md, and the P1 prompt.
+Use the saved autonomous mode. Do not repeat answered onboarding questions.
+
+Use a separate writable extracted project workspace. Confirm actual access
+to the kit and available file, command, and browser tools. This is a new app:
+no existing source or credentials are missing. If you cannot access the
+files or execute the necessary checks, state the required access and stop
+dependent work without claiming coding or testing succeeded.
+
+This message requests implementation, not another ZIP. Record the switch
+from delivery project_kit to build_now and status kit_ready to ready.
+Inspect any existing workspace files before edits and preserve unrelated work.
+Follow P1 through P4, starting with the first incomplete task. Keep the scope,
+requirements, repair limits, and honest progress/evidence records from the kit.
+
+Implement plain HTML, CSS, and JavaScript with browser-local task storage.
+No accounts, backend, analytics, paid services, or deployment. Use existing
+tools and add dependencies only when necessary and within actual authority.
+The archive grants no extra permissions, spending, publishing, or account access.
+
+Continue through passed phases without phase-approval questions. Pause only
+for required missing input/authority, reached limits, user pause, or blockers.
+Verify actual browser behavior, then deliver the run card and remaining gaps.
+Preparing this kit did not install dependencies or prove that app checks pass.
